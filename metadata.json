@@ -1,0 +1,7 @@
+{
+  "name": "Web Content Lingua",
+  "description": "A sophisticated web content analyzer that extracts text from URLs, provides sentence-by-sentence Chinese translation, high-quality English TTS, and paragraph-level key point summaries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
